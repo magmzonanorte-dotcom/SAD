@@ -3,4 +3,5 @@
 <img width="387" height="565" alt="Captura de pantalla 2026-10-22 094117" src="https://github.com/user-attachments/assets/a6a3e3df-0484-4cc4-a63f-e6873e523a53" />
 <img width="1023" height="853" alt="image" src="https://github.com/user-attachments/assets/dffa7e25-0522-4693-b018-e90c8fe90ee7" />
 <img width="955" height="522" alt="image" src="https://github.com/user-attachments/assets/a30a9698-cf34-46c5-b963-bdcfe1670774" />
+<img width="717" height="150" alt="image" src="https://github.com/user-attachments/assets/db597ab1-a7e2-4d57-a49b-22cca380f937" />
 
